@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sudoku Solver</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Sudoku Solver</h1>
+
+      <div class="board-wrapper">
+        <div id="board" class="board" aria-label="Sudoku board"></div>
+      </div>
+
+      <div class="controls">
+        <button id="new-game-btn" type="button">New Game</button>
+        <button id="reset-btn" type="button">Reset Game</button>
+      </div>
+
+      <p id="message" class="message" aria-live="polite"></p>
+    </main>
+
+    <script src="sudoku.js"></script>
+  </body>
+</html>
